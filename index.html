@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Non-Linear Reader</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <main class="app" data-state="landing">
+
+      <div class="topbar">
+        <div class="topbar-left"></div>
+
+        <div class="topbar-right">
+          <div class="modes" role="group" aria-label="Interaction modes">
+            <button class="modeBtn" data-mode="quiet" type="button">Quiet</button>
+            <button class="modeBtn" data-mode="dense" type="button">Dense</button>
+            <button class="modeBtn" data-mode="strict" type="button">Strict</button>
+          </div>
+          <button class="historyBtn" id="historyBtn" type="button">History</button>
+        </div>
+      </div>
+
+      <div class="meta" aria-hidden="true">state: <span id="stateLabel">landing</span> · path count: <span id="pathCount">00</span></div>
+      <button class="return-btn" id="returnBtn" aria-label="Return to all choices">Return</button>
+
+      <p class="helper" id="helperText">drag to move · ⌥ drag to rotate · esc to return</p>
+
+      <div class="ghost-layer" id="ghostLayer" aria-hidden="true"></div>
+
+      <div class="canvas" id="canvas" aria-label="Choice canvas">
+        <button class="pill" data-id="0">Every choice creates more than one future.</button>
+        <button class="pill" data-id="1">Returning is not the same as starting over.</button>
+        <button class="pill" data-id="2">The path you don’t take still exists.</button>
+        <button class="pill" data-id="3">An ending can still lead elsewhere.</button>
+        <button class="pill" data-id="4">Another direction.</button>
+        <button class="pill" data-id="5">Possible path.</button>
+        <button class="pill" data-id="6">Enter.</button>
+        <button class="pill" data-id="7">Return changes meaning.</button>
+        <button class="pill" data-id="8">A false ending.</button>
+        <button class="pill" data-id="9">Still unfolding.</button>
+        <button class="pill" data-id="10">Loop back.</button>
+        <button class="pill" data-id="11">Remain here.</button>
+        <button class="pill" data-id="12">Move elsewhere.</button>
+        <button class="pill" data-id="13">A parallel version.</button>
+        <button class="pill" data-id="14">A hidden branch.</button>
+        <button class="pill" data-id="15">A fork in time.</button>
+        <button class="pill" data-id="16">A choice remembered.</button>
+        <button class="pill" data-id="17">A choice forgotten.</button>
+        <button class="pill" data-id="18">Not taken.</button>
+        <button class="pill" data-id="19">Taken too soon.</button>
+        <button class="pill" data-id="20">Taken too late.</button>
+        <button class="pill" data-id="21">Meaning shifts.</button>
+        <button class="pill" data-id="22">Re-enter.</button>
+        <button class="pill" data-id="23">Continue.</button>
+      </div>
+
+      <div class="wheel" id="wheel" aria-label="Choice wheel" aria-hidden="true">
+        <div class="wheel-track" id="wheelTrack">
+          <button class="wheel-item" data-id="0">Every choice creates more than one future.</button>
+          <button class="wheel-item" data-id="1">Returning is not the same as starting over.</button>
+          <button class="wheel-item" data-id="2">The path you don’t take still exists.</button>
+          <button class="wheel-item" data-id="3">An ending can still lead elsewhere.</button>
+          <button class="wheel-item" data-id="4">Another direction.</button>
+          <button class="wheel-item" data-id="5">Possible path.</button>
+          <button class="wheel-item" data-id="6">Enter.</button>
+          <button class="wheel-item" data-id="7">Return changes meaning.</button>
+          <button class="wheel-item" data-id="8">A false ending.</button>
+          <button class="wheel-item" data-id="9">Still unfolding.</button>
+          <button class="wheel-item" data-id="10">Loop back.</button>
+          <button class="wheel-item" data-id="11">Remain here.</button>
+          <button class="wheel-item" data-id="12">Move elsewhere.</button>
+          <button class="wheel-item" data-id="13">A parallel version.</button>
+          <button class="wheel-item" data-id="14">A hidden branch.</button>
+          <button class="wheel-item" data-id="15">A fork in time.</button>
+          <button class="wheel-item" data-id="16">A choice remembered.</button>
+          <button class="wheel-item" data-id="17">A choice forgotten.</button>
+          <button class="wheel-item" data-id="18">Not taken.</button>
+          <button class="wheel-item" data-id="19">Taken too soon.</button>
+          <button class="wheel-item" data-id="20">Taken too late.</button>
+          <button class="wheel-item" data-id="21">Meaning shifts.</button>
+          <button class="wheel-item" data-id="22">Re-enter.</button>
+          <button class="wheel-item" data-id="23">Continue.</button>
+        </div>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
